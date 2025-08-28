@@ -17,8 +17,9 @@ public class ModulusQuestion {
         fw.write(randomLimit + " % " + randomLimit2 + " = ?\r\n");
         fw.close();
 
-        System.out.println("A new qustion added");
+        System.out.println("A new question added");
 
         System.out.println("");
     }
+
 }
